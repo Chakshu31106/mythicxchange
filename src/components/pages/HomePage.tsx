@@ -235,7 +235,7 @@ export default function HomePage() {
                 <Link to="/browse?category=weapons" className="block w-full h-full">
                   <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors z-10" />
                   <Image
-                    src="https://static.wixstatic.com/media/475f57_c9eb312739f34a40932a9679669eabe1~mv2.png?id=collection-weapons"
+                    src="https://static.wixstatic.com/media/475f57_25493fd19e274750ba80ed1e96cbe45a~mv2.png?id=collection-weapons"
                     alt="Legendary Weapons"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
