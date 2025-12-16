@@ -244,14 +244,9 @@ export default function HomePage() {
                   </div>
                 </Link>
               </div>
-              <div className="flex-1 relative group overflow-hidden rounded-2xl min-h-[300px]">
+              <div className="flex-1 relative group overflow-hidden rounded-2xl min-h-[300px] bg-foreground">
                 <Link to="/browse?category=artifacts" className="block w-full h-full">
                   <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors z-10" />
-                  <Image
-                    src="https://static.wixstatic.com/media/475f57_76028855f1ca49d6a719c9bbdd2b473b~mv2.png?id=collection-artifacts"
-                    alt="Divine Artifacts"
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                  />
                   <div className="absolute bottom-0 left-0 p-8 z-20">
                     <h3 className="font-heading text-3xl md:text-4xl text-marble-white group-hover:translate-x-2 transition-transform">Divine Artifacts</h3>
                   </div>
